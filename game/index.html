@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0b0f0c;
+    color: #c9e4c5;
+  }
+  body {
+    font-family: "Courier New", Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  #screen {
+    margin: 12px 8px 4px 8px;
+    padding: 14px 18px;
+    background: #0d130e;
+    border: 2px solid #3d5a3a;
+    border-radius: 6px;
+    font-size: 15px;
+    line-height: 1.35;
+    white-space: pre;
+    color: #c9e4c5;
+    /* The screen is one text frame; it never scrolls sideways at 1280 wide. */
+    max-width: 1240px;
+    overflow-x: auto;
+  }
+  #hint {
+    color: #7fa37a;
+    font-size: 13px;
+    margin: 0 0 12px 0;
+  }
+</style>
+</head>
+<body>
+<pre id="screen">Loading the pass…</pre>
+<p id="hint">Keyboard turns: arrows / WASD to move, B bandage, . wait, 1–6 choose, R climb again.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
